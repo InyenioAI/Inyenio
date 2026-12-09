@@ -8,6 +8,7 @@
   <title>Inyenio | IA y ciberseguridad para pymes</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" type="image/png" href="public/inyenio-logo-transparent.png" />
+  <script src="public/process-carousel.js" defer></script>
 </head>
 <body>
   <header>
@@ -33,23 +34,81 @@
   </section>
 
   <section class="section" id="servicios" aria-labelledby="process-title">
-    <div class="container process-film">
-      <div class="process-film-copy">
+    <div class="container process-layout">
+      <div class="process-copy">
         <h2 id="process-title" class="section-title">Cómo te ayudamos</h2>
-        <p>Del correo al presupuesto. Dos consultores de Inyenio visitan una pyme, escuchan a quienes preparan los presupuestos y acompañan al equipo hasta comprobar cómo funciona el nuevo proceso.</p>
-        <p class="process-film-note">Caso ilustrativo · 36 s</p>
+        <p>Del correo al presupuesto. Acompaña a una pyme desde la primera visita de Inyenio hasta la revisión de los resultados.</p>
+        <p class="process-note">Caso ilustrativo · 7 etapas</p>
       </div>
-      <div class="process-film-player glass">
-        <video controls playsinline preload="none" poster="public/proceso-inyenio.jpg" width="900" height="900" aria-label="Del correo al presupuesto: las cinco etapas del proceso de Inyenio">
-          <source src="public/proceso-inyenio.mp4" type="video/mp4" />
-          <a href="public/proceso-inyenio.mp4">Ver el vídeo del proceso</a>
-        </video>
+      <div class="process-carousel glass" data-process-carousel="" role="region" aria-label="Del correo al presupuesto">
+        <div class="process-track" id="process-slides" data-process-track="" tabindex="0" aria-label="Etapas del caso práctico">
+          <article class="process-slide">
+            <img src="public/proceso/visita.webp" alt="Los consultores saludan al propietario en la recepción." width="600" height="600" loading="lazy" decoding="async" />
+            <div class="process-caption">
+              <p class="process-stage">Primera visita</p>
+              <h3>Conocemos al cliente</h3>
+              <p>Dos consultores de Inyenio visitan la empresa y se reúnen con su propietario.</p>
+            </div>
+          </article>
+          <article class="process-slide">
+            <img src="public/proceso/auditoria.webp" alt="Los consultores toman notas mientras dos trabajadores les enseñan su proceso." width="600" height="600" loading="lazy" decoding="async" />
+            <div class="process-caption">
+              <p class="process-stage">Auditoría</p>
+              <h3>Escuchamos al equipo</h3>
+              <p>Volvemos para hablar con los trabajadores y ver cómo usan la IA y cómo preparan los presupuestos.</p>
+            </div>
+          </article>
+          <article class="process-slide">
+            <img src="public/proceso/propuesta.webp" alt="Los dos consultores revisan un diagrama frente a una pizarra." width="600" height="600" loading="lazy" decoding="async" />
+            <div class="process-caption">
+              <p class="process-stage">Propuesta</p>
+              <h3>Diseñamos el nuevo flujo</h3>
+              <p>Definimos qué automatizar, qué datos proteger y qué tiempo podría recuperar el equipo.</p>
+            </div>
+          </article>
+          <article class="process-slide">
+            <img src="public/proceso/aprobacion.webp" alt="El propietario aprueba la propuesta junto a los consultores." width="600" height="600" loading="lazy" decoding="async" />
+            <div class="process-caption">
+              <p class="process-stage">Visto bueno</p>
+              <h3>Acordamos el plan</h3>
+              <p>El propietario aprueba el alcance y quién revisará cada presupuesto.</p>
+            </div>
+          </article>
+          <article class="process-slide">
+            <img src="public/proceso/implementacion.webp" alt="Los consultores acompañan a los trabajadores en sus puestos." width="600" height="600" loading="lazy" decoding="async" />
+            <div class="process-caption">
+              <p class="process-stage">Implementación</p>
+              <h3>Lo ponemos en marcha</h3>
+              <p>La IA prepara el borrador con los datos necesarios y una persona lo aprueba.</p>
+            </div>
+          </article>
+          <article class="process-slide">
+            <img src="public/proceso/comparativa.webp" alt="El equipo compara dos presupuestos sobre la mesa." width="600" height="600" loading="lazy" decoding="async" />
+            <div class="process-caption">
+              <p class="process-stage">Benchmark</p>
+              <h3>Comparamos el resultado</h3>
+              <p>Contrastamos tiempo, calidad y protección de datos con el proceso anterior.</p>
+            </div>
+          </article>
+          <article class="process-slide">
+            <img src="public/proceso/seguimiento.webp" alt="Los consultores, el propietario y los trabajadores revisan la evolución del proyecto." width="600" height="600" loading="lazy" decoding="async" />
+            <div class="process-caption">
+              <p class="process-stage">Monitorización</p>
+              <h3>El proyecto sigue creciendo</h3>
+              <p>Si el flujo cumple los objetivos, ajustamos lo que haga falta y valoramos ampliar la automatización.</p>
+            </div>
+          </article>
+        </div>
+        <div class="process-controls" data-process-controls="" hidden>
+          <button type="button" class="process-arrow" data-process-prev="" aria-controls="process-slides" aria-label="Etapa anterior"></button>
+          <button type="button" class="process-arrow" data-process-next="" aria-controls="process-slides" aria-label="Etapa siguiente"></button>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="section" id="nosotros">
-    <div class="container about-panel glass">
+    <div class="container about-layout">
       <div class="about-text">
         <h2 class="section-title">Sobre Inyenio</h2>
         <p>Ayudamos a pymes que quieren dar sus primeros pasos con la IA o pasar de usarla de vez en cuando a incorporarla a su forma de trabajar.</p>
@@ -61,10 +120,10 @@
   <section class="section contact" id="contacto">
     <div class="container">
       <div class="section-heading">
-        <h2>Hablemos de tu empresa</h2>
+        <h2>Empezamos</h2>
         <p class="section-subtitle">Cuéntanos cómo trabaja tu equipo y qué te gustaría mejorar o proteger.</p>
       </div>
-      <form class="contact-form glass">
+      <form class="contact-form">
         <label>Tu nombre <input type="text" name="name" required /></label>
         <label>Correo electrónico <input type="email" name="email" required /></label>
         <label>Mensaje <textarea name="message" rows="4" required></textarea></label>

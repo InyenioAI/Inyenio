@@ -2,7 +2,7 @@ export default function About() {
   return (
     <section id="nosotros" className="section">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="about-panel glass grid md:grid-cols-2 items-center">
+        <div className="about-layout grid md:grid-cols-2 items-center">
           <div>
             <h2 className="section-title mb-6">Sobre Inyenio</h2>
             <p className="text-lg mb-6 leading-relaxed">

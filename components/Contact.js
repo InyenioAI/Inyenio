@@ -3,7 +3,7 @@ export default function Contact() {
     <section id="contacto" className="section contact">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="section-heading">
-          <h2 className="section-title">Hablemos de tu empresa</h2>
+          <h2 className="section-title">Empezamos</h2>
           <p className="section-subtitle">
             Cuéntanos cómo trabaja tu equipo y qué te gustaría mejorar o proteger.
           </p>
@@ -13,7 +13,7 @@ export default function Contact() {
           <form
             action="https://formspree.io/f/tu-form-id"
             method="POST"
-            className="contact-form glass grid md:grid-cols-2 gap-6"
+            className="contact-form grid md:grid-cols-2 gap-6"
           >
             <div className="flex flex-col gap-2">
               <label htmlFor="name" className="text-sm font-medium">
